@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    background-color: #FDFCF6;
+    color: #3E4A3F;
+  }
+}
+
+.font-serif-natural {
+  font-family: 'Lora', Georgia, 'Times New Roman', serif;
+}
+
+.card-natural {
+  background-color: #FFFFFF;
+  border-radius: 20px;
+  border: 1px solid #E2E0D5;
+  box-shadow: 0 4px 20px rgba(95, 116, 100, 0.05);
+}
+
+.input-natural {
+  background-color: #FFFFFF;
+  border: 1px solid #E2E0D5;
+  border-radius: 12px;
+  color: #3E4A3F;
+  transition: all 0.2s ease-in-out;
+}
+
+.input-natural:focus {
+  border-color: #5F7464;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(95, 116, 100, 0.15);
+}
+
+.btn-natural-primary {
+  background-color: #5F7464;
+  color: #FFFFFF;
+  border-radius: 9999px;
+  transition: all 0.2s ease;
+}
+
+.btn-natural-primary:hover {
+  background-color: #4A5A4D;
+  box-shadow: 0 6px 16px rgba(95, 116, 100, 0.25);
+}
+
+.btn-natural-secondary {
+  border: 1px solid #5F7464;
+  color: #5F7464;
+  background-color: transparent;
+  border-radius: 9999px;
+  transition: all 0.2s ease;
+}
+
+.btn-natural-secondary:hover {
+  background-color: #E9EDEA;
+}
+
+.tag-strength-natural {
+  background-color: #E9EDEA;
+  color: #4A5A4D;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 500;
+  border: 1px solid #D5DDD7;
+  transition: all 0.15s ease;
+}
+
+.tag-strength-natural:hover {
+  background-color: #DDE4DF;
+  border-color: #5F7464;
+}
+
+.tag-growth-natural {
+  background-color: #F7EFE9;
+  color: #8C5B3E;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  font-size: 11px;
+  font-weight: 500;
+  border: 1px solid #ECDCCF;
+  transition: all 0.15s ease;
+}
+
+.tag-growth-natural:hover {
+  background-color: #EEDCCE;
+  border-color: #8C5B3E;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  header,
+  footer,
+  #student-report-form,
+  #report-result-card,
+  #main-navbar,
+  .print\:hidden {
+    display: none !important;
+  }
+
+  #print-modal-overlay {
+    position: static !important;
+    background: none !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  #print-modal-container {
+    max-width: 100% !important;
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    max-height: none !important;
+  }
+
+  #printable-content {
+    padding: 0 !important;
+  }
+}
+

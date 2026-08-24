@@ -1,0 +1,6 @@
+{
+  "name": "Bintang Akhlak SDIT - Generator Narasi Rapor Karakter",
+  "description": "Aplikasi Asisten Guru SDIT untuk menyusun narasi rapor perkembangan karakter Islami (Bintang Akhlak) berbasis AI dengan ekspor PDF dan format catatan resmi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
